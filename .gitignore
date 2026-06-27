@@ -1,0 +1,22 @@
+# Compiled binary
+space-shooter
+*.exe
+*.o
+*.out
+
+# Build folders
+build/
+bin/
+
+# Rough/test files
+src/rough.cpp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.vcxproj
+*.sln
