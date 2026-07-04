@@ -151,15 +151,3 @@ space-shooter/
 - **Dynamic memory** — `Enemy*` array with `new`/`delete` for polymorphic enemies
 
 ---
-
-## 🎓 Course Info
-
-> **Course:** Object Oriented Programming (CS-1004)  
-> **University:** FAST University NUCES, Islamabad  
-> **Semester:** Spring 2023 (Semester 2)
-
----
-
-## 📄 License
-
-Educational use only.
