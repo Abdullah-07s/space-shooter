@@ -2,9 +2,6 @@
 
 A fully playable terminal-based space shooter game built in **C++** using a deep object-oriented architecture. Developed as the OOP semester project at FAST University NUCES, Spring 2023.
 
-> **Course:** Object Oriented Programming (CS-1004) — FAST University NUCES, Spring 2023  
-> **Student:** Abdullah Manzoor Mallick (22i-1103)
-
 ---
 
 ## 🎮 Gameplay
